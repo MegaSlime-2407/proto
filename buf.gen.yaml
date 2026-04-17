@@ -1,0 +1,8 @@
+version: v1
+plugins:
+  - plugin: go
+    out: ../gen
+    opt: module=github.com/MegaSlime-2407/generated
+  - plugin: go-grpc
+    out: ../gen
+    opt: module=github.com/MegaSlime-2407/generated
